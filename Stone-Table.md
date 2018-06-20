@@ -6,5 +6,7 @@ They consist of a plain stone base with a tablecloth on top, purely for decorati
 ### Crafting
 
 [] [Group:Wool]  []
+
 [] [Group:Stone] []
+
 []      []       []
